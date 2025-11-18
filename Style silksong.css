@@ -1,0 +1,36 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    gap: 30px;
+    margin-left:0%;
+    margin-top:0%;
+    margin-bottom:0%;
+}
+.menu {
+    text-align: left;
+    margin-left: 5%;
+    padding-left: 5%;
+    line-height: 2;
+    list-style-type: none;
+}
+
+aside{
+    width: 20%;
+    background-color : hsl(209, 74%, 91%);
+    margin:auto;
+    margin-top:0%;
+    margin-bottom:0%;
+    padding:auto;
+}
+
+h3{
+    margin-left: 10%
+}
+
+main{
+    margin-top:30px;
+}
+
+img{
+    width:100%;
+}
